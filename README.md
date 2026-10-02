@@ -6,7 +6,7 @@
   <a href="#"><img src="https://img.shields.io/github/stars/Stichoza?style=for-the-badge&logo=github&color=yellow"></a>
   <a href="#js-contribution-activity-description"><img src="https://badges.strrl.dev/contributions/yearly/Stichoza?style=for-the-badge&label=yearly%20contributions&logo=github"></a>
 </p>
-<p align="center"><a href="#"><img src="https://skillicons.dev/icons?i=php,laravel,javascript,typescript,nodejs,vuejs,adonis,sass,tailwind,bootstrap,mysql,postgres,redis"></a></p>
+<p align="center"><a href="#"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php%2Claravel%2Cjavascript%2Ctypescript%2Cnodejs%2Cvuejs%2Cadonis%2Csass%2Ctailwind%2Cbootstrap%2Cmysql%2Cpostgres%2Credis"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=php%2Claravel%2Cjavascript%2Ctypescript%2Cnodejs%2Cvuejs%2Cadonis%2Csass%2Ctailwind%2Cbootstrap%2Cmysql%2Cpostgres%2Credis&theme=light"><img src="https://skillicons.dev/icons?i=php%2Claravel%2Cjavascript%2Ctypescript%2Cnodejs%2Cvuejs%2Cadonis%2Csass%2Ctailwind%2Cbootstrap%2Cmysql%2Cpostgres%2Credis&theme=light" align="texttop"></picture></a></p>
 
 <h2></h2>
 
